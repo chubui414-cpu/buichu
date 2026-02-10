@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Liên hệ – Nhóm nhạc BTS </title>
+<style>
+/* ===== CHUNG ===== */
+body{
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, mistyrose, aliceblue);
+    color: dimgray;
+}
+
+/* ===== HEADER ===== */
+header{
+    background: linear-gradient(90deg, lightpink, lightskyblue);
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom-left-radius: 45px;
+    border-bottom-right-radius: 45px;
+}
+
+header h1{
+    margin: 0;
+    font-size: 36px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+}
+
+/* ===== KHUNG CHÍNH ===== */
+.container{
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 35px 40px;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px lightgray;
+}
+
+/* ===== TIÊU ĐỀ ===== */
+.container h2{
+    color: hotpink;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* ===== THÔNG TIN LIÊN HỆ ===== */
+.contact-info{
+    background: lavenderblush;
+    padding: 22px;
+    border-radius: 25px;
+    margin-bottom: 30px;
+}
+
+.contact-info p{
+    line-height: 1.8;
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+/* ===== FORM ===== */
+form{
+    margin-top: 20px;
+}
+
+label{
+    font-weight: 600;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 12px 14px;
+    margin: 8px 0 18px;
+    border: 2px solid lavender;
+    border-radius: 18px;
+    font-size: 15px;
+    font-family: 'Quicksand', sans-serif;
+}
+
+textarea{
+    resize: none;
+    height: 120px;
+}
+
+/* ===== NÚT GỬI ===== */
+button{
+    background: linear-gradient(90deg, pink, plum);
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover{
+    background: linear-gradient(90deg, hotpink, mediumpurple);
+}
+
+/* ===== NÚT QUAY VỀ ===== */
+.back{
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 32px;
+    background: linear-gradient(90deg, lightpink, lightskyblue);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📞 Liên hệ Nhóm nhạc BTS </h1>
+</header>
+
+<div class="container">
+
+    <h2>📌 Thông tin liên hệ</h2>
+    <div class="contact-info">
+        <p>📧 Email: BANGTANBOMB@example.com</p>
+        <p>🌐 Fanpage: facebook.com/bts</p>
+        <p>🎤 Lĩnh vực: Âm nhạc (K-pop, Pop, Hip-hop, R&B, EDM) và giải trí toàn cầu</p>
+    </div>
+
+    <h2>✍️ Gửi lời nhắn</h2>
+    <form>
+        <label>Họ và tên:</label>
+        <input type="text" placeholder="Nhập họ tên của bạn">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Nhập email của bạn">
+
+        <label>Nội dung:</label>
+        <textarea placeholder="Nhập nội dung liên hệ..."></textarea>
+
+        <button type="submit">Gửi liên hệ</button>
+    </form>
+
+    <a class="back" href="#">⬅ Quay về Trang chủ</a>
+
+</div>
+
+</body>
+</html>
